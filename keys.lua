@@ -104,4 +104,5 @@ return {
     -- PAID keys (monthly / lifetime) — keep these at the bottom
     ["voalus-MONTH-A1B2C3D4"] = { tier = "monthly", expires = 0 },
     ["voalus-LIFETIME-089945910495"] = { tier = "lifetime", expires = 0 },
+    ["voalus-OWNER-9f4c2a7e1d8b"] = { tier = "lifetime", expires = 0 },
 }
